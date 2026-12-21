@@ -1,0 +1,385 @@
+<!doctype html>
+<html lang="en" data-lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Med &amp; Supplement Interaction Checker — Check Drug Interactions Instantly</title>
+  <meta name="description" content="Add your medicines and supplements — Tylenol, cold medicine, omega-3, iron, calcium and more — and get an instant traffic-light verdict on contraindications, duplicate ingredients and dosing gaps. Based on MFDS DUR data.">
+  <meta name="google-adsense-account" content="ca-pub-3132562341790872">
+  <meta name="theme-color" content="#0d9488">
+  <link rel="canonical" href="https://pill.1yeol.com/en/">
+  <link rel="alternate" hreflang="ko" href="https://pill.1yeol.com/">
+  <link rel="alternate" hreflang="en" href="https://pill.1yeol.com/en/">
+  <link rel="alternate" hreflang="x-default" href="https://pill.1yeol.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Pill Check">
+  <meta property="og:title" content="Can I take these together? 💊">
+  <meta property="og:description" content="Add two or more items to your pillbox and see contraindications, duplicate ingredients and dosing gaps in 3 seconds. Share the result with family.">
+  <meta property="og:url" content="https://pill.1yeol.com/en/">
+  <meta property="og:image" content="https://pill.1yeol.com/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Can I take these together? 💊">
+  <meta name="twitter:description" content="Add two or more items to your pillbox and see contraindications, duplicate ingredients and dosing gaps in 3 seconds. Share the result with family.">
+  <meta name="twitter:image" content="https://pill.1yeol.com/og-image.png">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%92%8A%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/style.css">
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3132562341790872" crossorigin="anonymous"></script>
+  <script src="/data.js" defer></script>
+  <script src="/core.js" defer></script>
+  <script src="/app.js" defer></script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "Med & Supplement Interaction Checker", "url": "https://pill.1yeol.com/en/", "description": "Add your medicines and supplements — Tylenol, cold medicine, omega-3, iron, calcium and more — and get an instant traffic-light verdict on contraindications, duplicate ingredients and dosing gaps. Based on MFDS DUR data.", "applicationCategory": "HealthApplication", "operatingSystem": "Any", "inLanguage": "en", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}, {"@type": "FAQPage", "inLanguage": "en", "mainEntity": [{"@type": "Question", "name": "Where does the interaction information come from?", "acceptedAnswer": {"@type": "Answer", "text": "We combine a built-in database of representative ingredients based on MFDS public data (DUR contraindications and e-drug info) with live API lookups. Live results are cached in D1 for 7 days to protect the free quota."}}, {"@type": "Question", "name": "If it says 'Safe', can I take them without worrying?", "acceptedAnswer": {"@type": "Answer", "text": "No. This is a quick reference tool for major interactions only. Your conditions, doses and prescription matter — talk to a doctor or pharmacist before taking anything."}}, {"@type": "Question", "name": "How are dosing gaps decided?", "acceptedAnswer": {"@type": "Answer", "text": "We show well-known absorption interactions such as iron and calcium (2 hours) or levothyroxine and calcium (4 hours). These are references; your prescription label comes first."}}, {"@type": "Question", "name": "Can pregnant people or children use this?", "acceptedAnswer": {"@type": "Answer", "text": "Searching is fine, but pregnancy, breastfeeding and children need professional advice. Check pregnancy contraindications such as isotretinoin and vitamin A."}}, {"@type": "Question", "name": "Can I share the result with family?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Use 'Copy result to share' for text, or share the page address to reopen the same pillbox."}}, {"@type": "Question", "name": "Where is my medicine information stored?", "acceptedAnswer": {"@type": "Answer", "text": "The pillbox and checklist stay in your browser (localStorage) only. The server stores only anonymous combination check results and a 7-day cache — no personal information."}}]}]}</script>
+</head>
+<body>
+  <a class="skip-link" href="#search">Search medicines &amp; supplements</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="/en/">
+        <span class="brand-mark" aria-hidden="true">💊</span>
+        <span class="brand-name">Pill Check</span>
+      </a>
+      <nav class="header-nav" aria-label="Search">
+        <a href="#search">Search</a>
+        <a href="#top10">Top 10</a>
+        <a href="#checklist">Checklist</a>
+        <a href="#guide">How to use</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <div class="lang-switch" role="group" aria-label="Choose language">
+        <button type="button" data-lang="ko" aria-pressed="false">KR</button>
+        <button type="button" data-lang="en" aria-pressed="true">EN</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap hero-inner">
+        <span class="hero-badge">MFDS DUR &amp; e-drug data · Free</span>
+        <h1 id="hero-title">Can I take these medicines together?</h1>
+        <p class="hero-sub">Search for a medicine or supplement, add it to your pillbox, and get a traffic-light verdict on interactions, duplicate ingredients and dosing gaps.</p>
+        <form class="hero-search" id="hero-search-form" role="search" autocomplete="off">
+          <label class="sr-only" for="hero-search-input">Search medicine or supplement</label>
+          <input type="search" id="hero-search-input" name="q" placeholder="Search medicine or supplement (e.g. Tylenol, omega-3)" aria-label="Search medicine or supplement" maxlength="40">
+          <button type="submit" class="btn btn-hero">🔍 Search</button>
+        </form>
+        <p class="hero-note">Add 2 or more for an instant verdict · Copy and share the result with family and friends</p>
+        <p class="hero-notice"><span class="notice-db">Official MFDS-based representative ingredient &amp; interaction database + API integration</span><span class="notice-sep" aria-hidden="true"> · </span><span id="api-status" class="notice-status">Running on the built-in representative database</span></p>
+      </div>
+    </section>
+
+    <div class="wrap ad-wrap ad-top-wrap">
+      <span class="ad-label">Ad</span>
+      <div class="ad-slot ad-top" data-ad="top">
+        <ins class="adsbygoogle"
+             style="display:block"
+             data-ad-client="ca-pub-3132562341790872"
+             data-ad-slot="8039389961"
+             data-ad-format="auto"
+             data-full-width-responsive="true"></ins>
+        <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+      </div>
+    </div>
+
+    <div class="wrap app-grid">
+      <section class="card search-card" id="search" aria-labelledby="search-title">
+        <div class="search-grid">
+          <div class="search-main">
+            <h2 id="search-title">🔎 Search medicines &amp; supplements</h2>
+            <p class="hint">Part of a name is enough. Press 'Add to pillbox' on a result.</p>
+            <form class="search-box" id="search-form" role="search" autocomplete="off">
+              <label class="sr-only" for="search-input">Search medicines &amp; supplements</label>
+              <input type="search" id="search-input" name="q" placeholder="e.g. Tylenol, cold medicine, omega-3, warfarin" aria-label="Search medicines &amp; supplements" maxlength="40">
+              <button type="submit" class="btn btn-primary">Search</button>
+              <button type="button" class="btn btn-ghost" id="search-clear" hidden>Clear search</button>
+            </form>
+            <div class="chip-row" id="popular-row">
+              <span class="chip-label">Frequently searched</span>
+              <div class="chips" id="popular-chips"></div>
+            </div>
+            <p class="live-status" id="search-status" role="status" aria-live="polite" hidden></p>
+            <ul class="result-list" id="search-results" aria-live="polite"></ul>
+            <div class="live-panel" id="live-panel" hidden>
+              <h3>🏥 MFDS e-drug live product results</h3>
+              <ul class="live-list" id="live-list"></ul>
+            </div>
+          </div>
+
+          <aside class="pillbox-col" aria-labelledby="pillbox-title">
+            <div class="pillbox-head">
+              <h2 id="pillbox-title">🧺 My pillbox</h2>
+              <span class="count-pill" id="pillbox-count" hidden></span>
+              <button type="button" class="btn btn-small btn-ghost" id="pillbox-clear" hidden>Clear pillbox</button>
+            </div>
+            <p class="pillbox-empty" id="pillbox-empty">Your pillbox is empty. Search above to add a medicine or supplement.</p>
+            <ul class="pillbox-list" id="pillbox-list" aria-label="Items in my pillbox"></ul>
+            <p class="pillbox-hint" id="pillbox-hint" hidden>Add 2 or more items to get an instant interaction verdict.</p>
+          </aside>
+        </div>
+      </section>
+
+      <section class="card verdict-card" id="verdict" aria-labelledby="verdict-title" aria-live="polite">
+        <h2 id="verdict-title">🚦 Interaction verdict</h2>
+        <div class="verdict-empty" id="verdict-empty">
+          <div class="traffic" aria-hidden="true"><span class="lamp lamp-red"></span><span class="lamp lamp-amber"></span><span class="lamp lamp-green is-on"></span></div>
+          <div>
+            <h3 id="verdict-headline">Your pillbox is empty</h3>
+            <p id="verdict-sub">Search and add medicines or supplements.</p>
+          </div>
+        </div>
+        <div class="verdict-live" id="verdict-live" hidden></div>
+        <div class="verdict-body" id="verdict-body" hidden>
+          <div class="verdict-head" id="verdict-head">
+            <div class="traffic" id="verdict-traffic" aria-hidden="true"><span class="lamp lamp-red" id="lamp-red"></span><span class="lamp lamp-amber" id="lamp-amber"></span><span class="lamp lamp-green" id="lamp-green"></span></div>
+            <div class="verdict-head-text">
+              <h3 id="verdict-hero">Safe — no major interactions found</h3>
+              <p id="verdict-message">No clear contraindication or caution was found in the built-in database. Follow your prescription label.</p>
+              <p class="verdict-stats" id="verdict-stats"></p>
+            </div>
+          </div>
+          <div class="verdict-section" id="verdict-findings-wrap">
+            <h4>Combinations found</h4>
+            <ul class="finding-list" id="verdict-findings"></ul>
+            <p class="verdict-no-gaps" id="verdict-reviewed" hidden></p>
+          </div>
+          <div class="verdict-section" id="verdict-gaps-wrap" hidden>
+            <h4>⏱️ Dosing interval guidance</h4>
+            <ul class="gap-list" id="verdict-gaps"></ul>
+            <p class="verdict-no-gaps" id="verdict-no-gaps" hidden>No specific minimum gap is needed. Follow your prescription and pharmacist's instructions.</p>
+          </div>
+          <div class="verdict-section" id="verdict-official-wrap" hidden>
+            <h4>🏛️ Official MFDS DUR contraindication records</h4>
+            <ul class="official-list" id="verdict-official"></ul>
+            <p class="official-source">Source: MFDS DUR product information (contraindications)</p>
+          </div>
+          <div class="verdict-section" id="verdict-notes-wrap" hidden>
+            <h4>📋 Cautions &amp; tips per item</h4>
+            <ul class="notes-list" id="verdict-notes"></ul>
+          </div>
+          <div class="verdict-actions">
+            <button type="button" class="btn btn-primary" id="verdict-share">📤 Copy result to share</button>
+            <span class="verdict-disclaimer">⚠️ For reference only — does not replace advice from a doctor or pharmacist.</span>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <section class="section checklist-section" id="checklist" aria-labelledby="checklist-title">
+      <div class="wrap">
+        <p class="eyebrow">✓ Today</p>
+        <h2 id="checklist-title">🗓️ Today's dose checklist</h2>
+        <p class="lead">Tick off when you take each item in your pillbox today. Saved only in this browser.</p>
+        <div class="card checklist-card">
+          <div class="checklist-top">
+            <strong id="checklist-progress">Today's checklist {done} / {total}</strong>
+            <button type="button" class="btn btn-small btn-ghost" id="checklist-reset" hidden>Reset today</button>
+          </div>
+          <p class="checklist-empty" id="checklist-empty">Add items to your pillbox and today's checklist appears here.</p>
+          <div class="checklist-grid" id="checklist-grid"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section top10-section" id="top10" aria-labelledby="top10-title">
+      <div class="wrap">
+        <p class="eyebrow">One-click popular pairs</p>
+        <h2 id="top10-title">🔥 Top 10 supplement &amp; cold-medicine combinations</h2>
+        <p class="lead">Tap a card to load both items into your pillbox and see the verdict.</p>
+        <div class="top10-grid">
+          <button type="button" class="top10-card" data-items="tylenol,cold_med" data-card="t1">
+            <span class="top10-rank" aria-hidden="true">01</span>
+            <span class="top10-emoji" aria-hidden="true">💊</span>
+            <span class="top10-text"><strong>Tylenol + Cold Medicine</strong><small>Am I doubling acetaminophen?</small></span>
+            <span class="top10-try" aria-hidden="true">Tap to check →</span>
+          </button>
+          <button type="button" class="top10-card" data-items="tylenol,alcohol" data-card="t2">
+            <span class="top10-rank" aria-hidden="true">02</span>
+            <span class="top10-emoji" aria-hidden="true">🍺</span>
+            <span class="top10-text"><strong>Tylenol + Alcohol</strong><small>Can I drink after a fever reducer?</small></span>
+            <span class="top10-try" aria-hidden="true">Tap to check →</span>
+          </button>
+          <button type="button" class="top10-card" data-items="warfarin,vitamin_k" data-card="t3">
+            <span class="top10-rank" aria-hidden="true">03</span>
+            <span class="top10-emoji" aria-hidden="true">🩸</span>
+            <span class="top10-text"><strong>Warfarin + Vitamin K</strong><small>Blood thinner and green supplements</small></span>
+            <span class="top10-try" aria-hidden="true">Tap to check →</span>
+          </button>
+          <button type="button" class="top10-card" data-items="aspirin,omega3" data-card="t4">
+            <span class="top10-rank" aria-hidden="true">04</span>
+            <span class="top10-emoji" aria-hidden="true">🐟</span>
+            <span class="top10-text"><strong>Aspirin + Omega-3</strong><small>Heart medicine and fish oil</small></span>
+            <span class="top10-try" aria-hidden="true">Tap to check →</span>
+          </button>
+          <button type="button" class="top10-card" data-items="iron,calcium" data-card="t5">
+            <span class="top10-rank" aria-hidden="true">05</span>
+            <span class="top10-emoji" aria-hidden="true">🧲</span>
+            <span class="top10-text"><strong>Iron + Calcium</strong><small>Do they compete for absorption?</small></span>
+            <span class="top10-try" aria-hidden="true">Tap to check →</span>
+          </button>
+          <button type="button" class="top10-card" data-items="probiotics,amoxicillin" data-card="t6">
+            <span class="top10-rank" aria-hidden="true">06</span>
+            <span class="top10-emoji" aria-hidden="true">🦠</span>
+            <span class="top10-text"><strong>Probiotics + Antibiotic</strong><small>Why 2 hours apart?</small></span>
+            <span class="top10-try" aria-hidden="true">Tap to check →</span>
+          </button>
+          <button type="button" class="top10-card" data-items="ibuprofen,aspirin" data-card="t7">
+            <span class="top10-rank" aria-hidden="true">07</span>
+            <span class="top10-emoji" aria-hidden="true">💢</span>
+            <span class="top10-text"><strong>Ibuprofen + Aspirin</strong><small>Can two pain relievers mix?</small></span>
+            <span class="top10-try" aria-hidden="true">Tap to check →</span>
+          </button>
+          <button type="button" class="top10-card" data-items="atorvastatin,grapefruit" data-card="t8">
+            <span class="top10-rank" aria-hidden="true">08</span>
+            <span class="top10-emoji" aria-hidden="true">🍊</span>
+            <span class="top10-text"><strong>Statin + Grapefruit Juice</strong><small>Cholesterol medicine and grapefruit</small></span>
+            <span class="top10-try" aria-hidden="true">Tap to check →</span>
+          </button>
+          <button type="button" class="top10-card" data-items="vitamin_d,calcium" data-card="t9">
+            <span class="top10-rank" aria-hidden="true">09</span>
+            <span class="top10-emoji" aria-hidden="true">🦴</span>
+            <span class="top10-text"><strong>Vitamin D + Calcium</strong><small>A well-known good pairing</small></span>
+            <span class="top10-try" aria-hidden="true">Tap to check →</span>
+          </button>
+          <button type="button" class="top10-card" data-items="iron,vitamin_c" data-card="t10">
+            <span class="top10-rank" aria-hidden="true">10</span>
+            <span class="top10-emoji" aria-hidden="true">🍋</span>
+            <span class="top10-text"><strong>Iron + Vitamin C</strong><small>Better iron absorption together</small></span>
+            <span class="top10-try" aria-hidden="true">Tap to check →</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section guide-section" id="guide" aria-labelledby="guide-title">
+      <div class="wrap prose">
+        <p class="eyebrow">How to use</p>
+        <h2 id="guide-title">How to check</h2>
+        <p class="lead">Search a name, add it, and see the traffic light in 3 seconds.</p>
+        <div class="step">
+          <h3>① Search and add to your pillbox</h3>
+          <p>Part of a name is enough, like Tylenol or omega-3. Add 2 or more for an instant verdict.</p>
+        </div>
+
+        <div class="ad-wrap ad-mid-wrap">
+          <span class="ad-label">Ad</span>
+          <div class="ad-slot ad-mid" data-ad="mid">
+            <ins class="adsbygoogle"
+                 style="display:block; text-align:center;"
+                 data-ad-layout="in-article"
+                 data-ad-format="fluid"
+                 data-ad-client="ca-pub-3132562341790872"
+                 data-ad-slot="9877893278"></ins>
+            <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+          </div>
+        </div>
+
+        <div class="step">
+          <h3>② Read the traffic light</h3>
+          <p>Red (do not) means do not take together. Yellow (caution) means space them out or ask a pharmacist. Green (safe) means no known major interaction.</p>
+        </div>
+        <div class="step">
+          <h3>③ Check dosing gaps and cautions</h3>
+          <p>See duplicate ingredients, dosing gaps (e.g. 2 or 4 hours) and per-item cautions and tips together.</p>
+        </div>
+        <div class="step">
+          <h3>④ Track today with the checklist</h3>
+          <p>Tick morning, lunch, evening and bedtime for your pillbox items and watch your progress. It resets automatically each day.</p>
+        </div>
+
+        <div class="insurance-box">
+          <h3>🛡️ Health &amp; insurance checkpoints</h3>
+          <p>General information to help lower medicine and hospital costs and catch benefits you may have missed.</p>
+          <div class="insurance-grid">
+            <div class="insurance-item"><h4>Out-of-pocket cap refund (Korea)</h4><p>If your yearly out-of-pocket hospital costs exceed the cap, you may get a refund the following year. Check the NHIS refund notice.</p></div>
+            <div class="insurance-item"><h4>Private health insurance claims</h4><p>Keep receipts, itemized bills and prescriptions — they make claims and duplicate checks much easier.</p></div>
+            <div class="insurance-item"><h4>Year-end medical expense tax credit</h4><p>Medical costs above 3% of your gross salary can qualify for a tax credit. Glasses, contacts and implants can count too.</p></div>
+            <div class="insurance-item"><h4>Prescription and generic options</h4><p>Generic medicines with the same ingredient can lower your costs. Ask your pharmacist about substitution.</p></div>
+          </div>
+          <p class="insurance-outro">※ This is general information only and varies with your insurance, income and health status.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section faq-section" id="faq" aria-labelledby="faq-title">
+      <div class="wrap prose">
+        <p class="eyebrow">FAQ</p>
+        <h2 id="faq-title">❓ Frequently asked questions</h2>
+        <details open>
+          <summary>Where does the interaction information come from?</summary>
+          <p>We combine a built-in database of representative ingredients based on MFDS public data (DUR contraindications and e-drug info) with live API lookups. Live results are cached in D1 for 7 days to protect the free quota.</p>
+        </details>
+        <details>
+          <summary>If it says 'Safe', can I take them without worrying?</summary>
+          <p>No. This is a quick reference tool for major interactions only. Your conditions, doses and prescription matter — talk to a doctor or pharmacist before taking anything.</p>
+        </details>
+        <details>
+          <summary>How are dosing gaps decided?</summary>
+          <p>We show well-known absorption interactions such as iron and calcium (2 hours) or levothyroxine and calcium (4 hours). These are references; your prescription label comes first.</p>
+        </details>
+        <details>
+          <summary>Can pregnant people or children use this?</summary>
+          <p>Searching is fine, but pregnancy, breastfeeding and children need professional advice. Check pregnancy contraindications such as isotretinoin and vitamin A.</p>
+        </details>
+        <details>
+          <summary>Can I share the result with family?</summary>
+          <p>Yes. Use 'Copy result to share' for text, or share the page address to reopen the same pillbox.</p>
+        </details>
+        <details>
+          <summary>Where is my medicine information stored?</summary>
+          <p>The pillbox and checklist stay in your browser (localStorage) only. The server stores only anonymous combination check results and a 7-day cache — no personal information.</p>
+        </details>
+      </div>
+    </section>
+
+    <section class="section related-section" id="related" aria-labelledby="related-title">
+      <div class="wrap">
+        <h2 id="related-title">🔗 More useful tools</h2>
+        <p class="lead">1yeol tools for health, insurance and living costs.</p>
+        <div class="related-grid">
+          <a class="related-card" href="https://cheongyak.1yeol.com/">
+            <span class="related-icon" aria-hidden="true">🏦</span>
+            <span class="related-text"><strong>Housing subscription &amp; mortgage check</strong><small>Check loan and insurance repayment capacity</small></span>
+          </a>
+          <a class="related-card" href="https://salary.1yeol.com/">
+            <span class="related-icon" aria-hidden="true">💰</span>
+            <span class="related-text"><strong>Net salary calculator</strong><small>See health insurance and income figures</small></span>
+          </a>
+          <a class="related-card" href="https://tax.1yeol.com/">
+            <span class="related-icon" aria-hidden="true">🧾</span>
+            <span class="related-text"><strong>Year-end tax refund &amp; medical credit</strong><small>Check medical and checkup tax credits</small></span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <div class="wrap ad-wrap ad-bottom-wrap">
+      <span class="ad-label">Ad</span>
+      <div class="ad-slot ad-bottom" data-ad="bottom">
+        <ins class="adsbygoogle"
+             style="display:block"
+             data-ad-format="autorelaxed"
+             data-ad-client="ca-pub-3132562341790872"
+             data-ad-slot="6303636461"></ins>
+        <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>💊 Med &amp; Supplement Interaction Checker — a quick reference tool for medicine and supplement combinations</p>
+      <p class="footer-note2">For reference only — does not replace advice from a doctor or pharmacist. Always consult a professional before taking medicines.</p>
+      <div class="footer-meta">
+        <a href="/en/privacy">Privacy Policy</a>
+        <span>·</span>
+        <span>Data as of 2026-12-21</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+</body>
+</html>

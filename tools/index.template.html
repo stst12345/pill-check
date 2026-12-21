@@ -1,0 +1,315 @@
+<!doctype html>
+<html lang="[[html_lang]]" data-lang="[[lang]]">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>[[meta.title]]</title>
+  <meta name="description" content="[[meta.description]]">
+  <meta name="google-adsense-account" content="ca-pub-3132562341790872">
+  <meta name="theme-color" content="#0d9488">
+  <link rel="canonical" href="[[canonical]]">
+  <link rel="alternate" hreflang="ko" href="https://pill.1yeol.com/">
+  <link rel="alternate" hreflang="en" href="https://pill.1yeol.com/en/">
+  <link rel="alternate" hreflang="x-default" href="https://pill.1yeol.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="[[brand]]">
+  <meta property="og:title" content="[[meta.ogTitle]]">
+  <meta property="og:description" content="[[meta.ogDescription]]">
+  <meta property="og:url" content="[[canonical]]">
+  <meta property="og:image" content="https://pill.1yeol.com/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="[[og_locale]]">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="[[meta.ogTitle]]">
+  <meta name="twitter:description" content="[[meta.ogDescription]]">
+  <meta name="twitter:image" content="https://pill.1yeol.com/og-image.png">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%92%8A%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/style.css">
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3132562341790872" crossorigin="anonymous"></script>
+  <script src="/data.js" defer></script>
+  <script src="/core.js" defer></script>
+  <script src="/app.js" defer></script>
+  <script type="application/ld+json"><!--JSONLD--></script>
+</head>
+<body>
+  <a class="skip-link" href="#search">[[search.title]]</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="[[homeHref]]">
+        <span class="brand-mark" aria-hidden="true">[[brand.emoji]]</span>
+        <span class="brand-name">[[brand]]</span>
+      </a>
+      <nav class="header-nav" aria-label="[[nav.search]]">
+        <a href="#search">[[nav.search]]</a>
+        <a href="#top10">[[nav.top10]]</a>
+        <a href="#checklist">[[nav.checklist]]</a>
+        <a href="#guide">[[nav.guide]]</a>
+        <a href="#faq">[[nav.faq]]</a>
+      </nav>
+      <div class="lang-switch" role="group" aria-label="[[lang.switchAria]]">
+        <button type="button" data-lang="ko" aria-pressed="[[isKo]]">[[lang.ko]]</button>
+        <button type="button" data-lang="en" aria-pressed="[[isEn]]">[[lang.en]]</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap hero-inner">
+        <span class="hero-badge">[[hero.badge]]</span>
+        <h1 id="hero-title">[[hero.title]]</h1>
+        <p class="hero-sub">[[hero.subtitle]]</p>
+        <form class="hero-search" id="hero-search-form" role="search" autocomplete="off">
+          <label class="sr-only" for="hero-search-input">[[hero.searchAria]]</label>
+          <input type="search" id="hero-search-input" name="q" placeholder="[[hero.searchPlaceholder]]" aria-label="[[hero.searchAria]]" maxlength="40">
+          <button type="submit" class="btn btn-hero">🔍 [[hero.searchBtn]]</button>
+        </form>
+        <p class="hero-note">[[hero.note]]</p>
+        <p class="hero-notice"><span class="notice-db">[[notice.db]]</span><span class="notice-sep" aria-hidden="true"> · </span><span id="api-status" class="notice-status">[[notice.liveOff]]</span></p>
+      </div>
+    </section>
+
+    <div class="wrap ad-wrap ad-top-wrap">
+      <span class="ad-label">[[ad.label]]</span>
+      <div class="ad-slot ad-top" data-ad="top">
+        <ins class="adsbygoogle"
+             style="display:block"
+             data-ad-client="ca-pub-3132562341790872"
+             data-ad-slot="[[ad.top]]"
+             data-ad-format="auto"
+             data-full-width-responsive="true"></ins>
+        <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+      </div>
+    </div>
+
+    <div class="wrap app-grid">
+      <section class="card search-card" id="search" aria-labelledby="search-title">
+        <div class="search-grid">
+          <div class="search-main">
+            <h2 id="search-title">🔎 [[search.title]]</h2>
+            <p class="hint">[[search.hint]]</p>
+            <form class="search-box" id="search-form" role="search" autocomplete="off">
+              <label class="sr-only" for="search-input">[[search.title]]</label>
+              <input type="search" id="search-input" name="q" placeholder="[[search.placeholder]]" aria-label="[[search.title]]" maxlength="40">
+              <button type="submit" class="btn btn-primary">[[hero.searchBtn]]</button>
+              <button type="button" class="btn btn-ghost" id="search-clear" hidden>[[search.clear]]</button>
+            </form>
+            <div class="chip-row" id="popular-row">
+              <span class="chip-label">[[search.popular]]</span>
+              <div class="chips" id="popular-chips"></div>
+            </div>
+            <p class="live-status" id="search-status" role="status" aria-live="polite" hidden></p>
+            <ul class="result-list" id="search-results" aria-live="polite"></ul>
+            <div class="live-panel" id="live-panel" hidden>
+              <h3>🏥 [[search.liveTitle]]</h3>
+              <ul class="live-list" id="live-list"></ul>
+            </div>
+          </div>
+
+          <aside class="pillbox-col" aria-labelledby="pillbox-title">
+            <div class="pillbox-head">
+              <h2 id="pillbox-title">🧺 [[pillbox.title]]</h2>
+              <span class="count-pill" id="pillbox-count" hidden></span>
+              <button type="button" class="btn btn-small btn-ghost" id="pillbox-clear" hidden>[[pillbox.clear]]</button>
+            </div>
+            <p class="pillbox-empty" id="pillbox-empty">[[pillbox.empty]]</p>
+            <ul class="pillbox-list" id="pillbox-list" aria-label="[[pillbox.aria]]"></ul>
+            <p class="pillbox-hint" id="pillbox-hint" hidden>[[pillbox.needTwo]]</p>
+          </aside>
+        </div>
+      </section>
+
+      <section class="card verdict-card" id="verdict" aria-labelledby="verdict-title" aria-live="polite">
+        <h2 id="verdict-title">🚦 [[verdict.title]]</h2>
+        <div class="verdict-empty" id="verdict-empty">
+          <div class="traffic" aria-hidden="true"><span class="lamp lamp-red"></span><span class="lamp lamp-amber"></span><span class="lamp lamp-green is-on"></span></div>
+          <div>
+            <h3 id="verdict-headline">[[verdict.empty]]</h3>
+            <p id="verdict-sub">[[verdict.emptyDesc]]</p>
+          </div>
+        </div>
+        <div class="verdict-live" id="verdict-live" hidden></div>
+        <div class="verdict-body" id="verdict-body" hidden>
+          <div class="verdict-head" id="verdict-head">
+            <div class="traffic" id="verdict-traffic" aria-hidden="true"><span class="lamp lamp-red" id="lamp-red"></span><span class="lamp lamp-amber" id="lamp-amber"></span><span class="lamp lamp-green" id="lamp-green"></span></div>
+            <div class="verdict-head-text">
+              <h3 id="verdict-hero">[[verdict.safe]]</h3>
+              <p id="verdict-message">[[verdict.safeDesc]]</p>
+              <p class="verdict-stats" id="verdict-stats"></p>
+            </div>
+          </div>
+          <div class="verdict-section" id="verdict-findings-wrap">
+            <h4>[[verdict.findingsTitle]]</h4>
+            <ul class="finding-list" id="verdict-findings"></ul>
+            <p class="verdict-no-gaps" id="verdict-reviewed" hidden></p>
+          </div>
+          <div class="verdict-section" id="verdict-gaps-wrap" hidden>
+            <h4>⏱️ [[verdict.gapsTitle]]</h4>
+            <ul class="gap-list" id="verdict-gaps"></ul>
+            <p class="verdict-no-gaps" id="verdict-no-gaps" hidden>[[verdict.noGaps]]</p>
+          </div>
+          <div class="verdict-section" id="verdict-official-wrap" hidden>
+            <h4>🏛️ [[live.officialTitle]]</h4>
+            <ul class="official-list" id="verdict-official"></ul>
+            <p class="official-source">[[live.source]]</p>
+          </div>
+          <div class="verdict-section" id="verdict-notes-wrap" hidden>
+            <h4>📋 [[verdict.notesTitle]]</h4>
+            <ul class="notes-list" id="verdict-notes"></ul>
+          </div>
+          <div class="verdict-actions">
+            <button type="button" class="btn btn-primary" id="verdict-share">📤 [[verdict.share]]</button>
+            <span class="verdict-disclaimer">⚠️ [[notice.disclaimer]]</span>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <section class="section checklist-section" id="checklist" aria-labelledby="checklist-title">
+      <div class="wrap">
+        <p class="eyebrow">✓ [[checklist.today]]</p>
+        <h2 id="checklist-title">🗓️ [[checklist.title]]</h2>
+        <p class="lead">[[checklist.desc]]</p>
+        <div class="card checklist-card">
+          <div class="checklist-top">
+            <strong id="checklist-progress">[[checklist.progress]]</strong>
+            <button type="button" class="btn btn-small btn-ghost" id="checklist-reset" hidden>[[checklist.reset]]</button>
+          </div>
+          <p class="checklist-empty" id="checklist-empty">[[checklist.empty]]</p>
+          <div class="checklist-grid" id="checklist-grid"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section top10-section" id="top10" aria-labelledby="top10-title">
+      <div class="wrap">
+        <p class="eyebrow">[[top10.eyebrow]]</p>
+        <h2 id="top10-title">🔥 [[top10.title]]</h2>
+        <p class="lead">[[top10.subtitle]]</p>
+        <div class="top10-grid">
+<!--TOP10-->
+        </div>
+      </div>
+    </section>
+
+    <section class="section guide-section" id="guide" aria-labelledby="guide-title">
+      <div class="wrap prose">
+        <p class="eyebrow">[[guide.eyebrow]]</p>
+        <h2 id="guide-title">[[guide.title]]</h2>
+        <p class="lead">[[guide.intro]]</p>
+        <div class="step">
+          <h3>[[guide.s1Title]]</h3>
+          <p>[[guide.s1Body]]</p>
+        </div>
+
+        <div class="ad-wrap ad-mid-wrap">
+          <span class="ad-label">[[ad.label]]</span>
+          <div class="ad-slot ad-mid" data-ad="mid">
+            <ins class="adsbygoogle"
+                 style="display:block; text-align:center;"
+                 data-ad-layout="in-article"
+                 data-ad-format="fluid"
+                 data-ad-client="ca-pub-3132562341790872"
+                 data-ad-slot="[[ad.mid]]"></ins>
+            <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+          </div>
+        </div>
+
+        <div class="step">
+          <h3>[[guide.s2Title]]</h3>
+          <p>[[guide.s2Body]]</p>
+        </div>
+        <div class="step">
+          <h3>[[guide.s3Title]]</h3>
+          <p>[[guide.s3Body]]</p>
+        </div>
+        <div class="step">
+          <h3>[[guide.s4Title]]</h3>
+          <p>[[guide.s4Body]]</p>
+        </div>
+
+        <div class="insurance-box">
+          <h3>🛡️ [[guide.insuranceTitle]]</h3>
+          <p>[[guide.insuranceIntro]]</p>
+          <div class="insurance-grid">
+            <div class="insurance-item"><h4>[[guide.t1Title]]</h4><p>[[guide.t1Body]]</p></div>
+            <div class="insurance-item"><h4>[[guide.t2Title]]</h4><p>[[guide.t2Body]]</p></div>
+            <div class="insurance-item"><h4>[[guide.t3Title]]</h4><p>[[guide.t3Body]]</p></div>
+            <div class="insurance-item"><h4>[[guide.t4Title]]</h4><p>[[guide.t4Body]]</p></div>
+          </div>
+          <p class="insurance-outro">[[guide.outro]]</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section faq-section" id="faq" aria-labelledby="faq-title">
+      <div class="wrap prose">
+        <p class="eyebrow">[[faq.eyebrow]]</p>
+        <h2 id="faq-title">❓ [[faq.title]]</h2>
+        <details open>
+          <summary>[[faq.q1]]</summary>
+          <p>[[faq.a1]]</p>
+        </details>
+        <details>
+          <summary>[[faq.q2]]</summary>
+          <p>[[faq.a2]]</p>
+        </details>
+        <details>
+          <summary>[[faq.q3]]</summary>
+          <p>[[faq.a3]]</p>
+        </details>
+        <details>
+          <summary>[[faq.q4]]</summary>
+          <p>[[faq.a4]]</p>
+        </details>
+        <details>
+          <summary>[[faq.q5]]</summary>
+          <p>[[faq.a5]]</p>
+        </details>
+        <details>
+          <summary>[[faq.q6]]</summary>
+          <p>[[faq.a6]]</p>
+        </details>
+      </div>
+    </section>
+
+    <section class="section related-section" id="related" aria-labelledby="related-title">
+      <div class="wrap">
+        <h2 id="related-title">🔗 [[related.title]]</h2>
+        <p class="lead">[[related.subtitle]]</p>
+        <div class="related-grid">
+<!--RELATED-->
+        </div>
+      </div>
+    </section>
+
+    <div class="wrap ad-wrap ad-bottom-wrap">
+      <span class="ad-label">[[ad.label]]</span>
+      <div class="ad-slot ad-bottom" data-ad="bottom">
+        <ins class="adsbygoogle"
+             style="display:block"
+             data-ad-format="autorelaxed"
+             data-ad-client="ca-pub-3132562341790872"
+             data-ad-slot="[[ad.bottom]]"></ins>
+        <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>[[footer.note]]</p>
+      <p class="footer-note2">[[footer.note2]]</p>
+      <div class="footer-meta">
+        <a href="[[privacyHref]]">[[footer.privacy]]</a>
+        <span>·</span>
+        <span>[[footer.updated]]</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+</body>
+</html>

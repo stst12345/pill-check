@@ -1,0 +1,10 @@
+/data.js
+  Cache-Control: public, max-age=300
+/core.js
+  Cache-Control: public, max-age=300
+/style.css
+  Cache-Control: public, max-age=300
+/app.js
+  Cache-Control: public, max-age=300
+/og-image.png
+  Cache-Control: public, max-age=86400
