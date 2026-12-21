@@ -1,9 +1,0 @@
-name = "pill-check"
-compatibility_date = "2026-12-01"
-pages_build_output_dir = "public"
-
-# Cloudflare D1 바인딩 — Cloudflare에서 pill-check-db 생성 후 database_id 반영
-[[d1_databases]]
-binding = "DB"
-database_name = "pill-check-db"
-database_id = "ddcbbfe1-913f-4987-910c-6eafe67aa7e9"
