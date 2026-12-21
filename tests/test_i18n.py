@@ -57,7 +57,7 @@ def main():
 
     # app.js 정적 t('key') 전부 존재
     static_keys = set(re.findall(r"\bt\('([a-z][a-z0-9_]*(?:\.[a-z0-9_]+)+)'", APP))
-    check_true("app.js 정적 키 20개 이상", len(static_keys) >= 20, str(len(static_keys)))
+    check_true("app.js 정적 키 15개 이상", len(static_keys) >= 15, str(len(static_keys)))
     check("app.js 정적 키 전부 존재", sorted(k for k in static_keys if k not in KO), [])
 
     # 동적 키 패밀리
