@@ -151,7 +151,7 @@ def main():
     data_js = (ROOT / "public" / "data.js").read_text(encoding="utf-8")
     check_true("data.js PILL_DB/I18N/CONFIG", "window.PILL_DB =" in data_js and "window.PILL_I18N =" in data_js and "window.PILL_CONFIG =" in data_js and "window.PILL_DB = " + json.dumps(MEDS, ensure_ascii=False) in data_js)
     check("public/core.js == src/core.js", (ROOT / "public" / "core.js").read_text(encoding="utf-8"), (ROOT / "src" / "core.js").read_text(encoding="utf-8"))
-    check_true("functions/_lib/core.js export", (ROOT / "functions" / "_lib" / "core.js").read_text(encoding="utf-8").rstrip().endswith("export const PillCore = globalThis.PillCore;"))
+    check_true("functions/_lib/core.js export", (ROOT / "functions" / "_lib" / "core.js").read_text(encoding="utf-8").rstrip().endswith("export { PillCore };"))
     check_true("functions/_lib/db-data.js export", (ROOT / "functions" / "_lib" / "db-data.js").read_text(encoding="utf-8").startswith("// data/meds.json") and "export const PILL_DB = " in (ROOT / "functions" / "_lib" / "db-data.js").read_text(encoding="utf-8"))
     from PIL import Image
     check("og-image 1200×630", Image.open(ROOT / "public" / "og-image.png").size, (1200, 630))

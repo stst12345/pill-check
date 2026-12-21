@@ -142,7 +142,7 @@ def build_core() -> None:
     (PUBLIC / "core.js").write_text(src, encoding="utf-8")
     FUNCS.mkdir(parents=True, exist_ok=True)
     (FUNCS / "core.js").write_text(
-        src.rstrip() + "\n\nexport const PillCore = globalThis.PillCore;\n", encoding="utf-8"
+        src.rstrip() + "\n\nexport { PillCore };\n", encoding="utf-8"
     )
     (FUNCS / "db-data.js").write_text(
         "// data/meds.json에서 생성 — 직접 수정하지 마세요\nexport const PILL_DB = "

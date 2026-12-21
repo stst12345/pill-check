@@ -331,4 +331,4 @@ if (typeof window !== 'undefined') {
   window.PillCore = PillCore;
 }
 
-export const PillCore = globalThis.PillCore;
+export { PillCore };
