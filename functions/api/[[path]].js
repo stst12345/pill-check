@@ -22,7 +22,7 @@ export const RATE_LIMIT_MAX = 60;
 export const CACHE_TTL_MS = CACHE_DAYS * 24 * 3600 * 1000;
 export const ERROR_CACHE_TTL_MS = 3600 * 1000;
 export const TIMEOUT_CACHE_TTL_MS = 5 * 60 * 1000;
-export const DUR_TIMEOUT_MS = 10000;
+export const DUR_TIMEOUT_MS = 15000;
 export const EDRUG_TIMEOUT_MS = 15000;
 
 export const EDRUG_URL = 'https://apis.data.go.kr/1471000/DrbEasyDrugInfoService/getDrbEasyDrugList';
