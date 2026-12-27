@@ -223,8 +223,8 @@ def main():
         en_errors: list[str] = []
         en.on("pageerror", lambda e: en_errors.append(str(e)))
         en.goto(base + "/en/", wait_until="networkidle")
-        check_true("EN 타이틀", "Med & Supplement Interaction Checker" in en.title(), en.title())
-        check_true("EN h1", "Can I take these medicines together?" in en.locator("#hero-title").inner_text())
+        check_true("EN 타이틀", en.title().startswith("Drug Interaction Checker"), en.title())
+        check_true("EN h1", "Drug Interaction Checker" in en.locator("#hero-title").inner_text())
         check("EN 가로 넘침 0", overflow_x(en), 0)
         check_true("EN 초기 한글 0", not any("\uac00" <= ch <= "\ud7a3" for ch in en.locator("body").inner_text()), en.locator("body").inner_text()[:200])
         en.fill("#search-input", "tylenol")

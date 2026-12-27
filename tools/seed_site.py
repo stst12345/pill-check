@@ -14,7 +14,7 @@ SITE = {
     "nameKo": "약궁합 체크",
     "nameEn": "Pill Check",
     "titleKo": "내 약·영양제 병용금기 체크기",
-    "titleEn": "Med & Supplement Interaction Checker",
+    "titleEn": "Drug Interaction Checker",
 }
 
 ADSENSE = {
@@ -231,15 +231,15 @@ I18N_KO = {
 I18N_EN = {
     "lang": "en", "html_lang": "en", "og_locale": "en_US",
     "brand": "Pill Check", "brand.emoji": "💊",
-    "meta.title": "Med & Supplement Interaction Checker — Check Drug Interactions Instantly",
-    "meta.description": "Add your medicines and supplements — Tylenol, cold medicine, omega-3, iron, calcium and more — and get an instant traffic-light verdict on contraindications, duplicate ingredients and dosing gaps. Based on MFDS DUR data.",
-    "meta.ogTitle": "Can I take these together? 💊",
-    "meta.ogDescription": "Add two or more items to your pillbox and see contraindications, duplicate ingredients and dosing gaps in 3 seconds. Share the result with family.",
+    "meta.title": "Drug Interaction Checker — Check 2+ Meds Safely Free",
+    "meta.description": "Drug Interaction Checker: type 2+ medicine or supplement names to see contraindicated or caution combinations, dosing gaps and what to ask your pharmacist.",
+    "meta.ogTitle": "Drug Interaction Checker — Can I Take These Together? 💊",
+    "meta.ogDescription": "Drug Interaction Checker: type 2+ medicine or supplement names to see contraindicated or caution combinations, dosing gaps and what to ask your pharmacist.",
     "nav.search": "Search", "nav.top10": "Top 10", "nav.checklist": "Checklist", "nav.guide": "How to use", "nav.faq": "FAQ",
     "lang.ko": "KR", "lang.en": "EN", "lang.switchAria": "Choose language",
     "hero.badge": "MFDS DUR & e-drug data · Free",
-    "hero.title": "Can I take these medicines together?",
-    "hero.subtitle": "Search for a medicine or supplement, add it to your pillbox, and get a traffic-light verdict on interactions, duplicate ingredients and dosing gaps.",
+    "hero.title": "Drug Interaction Checker — Can I Take These Together?",
+    "hero.subtitle": "Type two or more medicine or supplement names (e.g. Tylenol, warfarin, omega-3) to instantly see contraindicated or caution combinations and dosing gaps — for reference only, not a diagnosis, so confirm with your pharmacist or doctor.",
     "hero.searchPlaceholder": "Search medicine or supplement (e.g. Tylenol, omega-3)",
     "hero.searchAria": "Search medicine or supplement",
     "hero.searchBtn": "Search",

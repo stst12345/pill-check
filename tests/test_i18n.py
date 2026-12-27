@@ -76,7 +76,7 @@ def main():
     for phrase in ("약궁합 체크", "내 약·영양제, 같이 먹어도 될까?", "병용금기 판정 결과", "오늘의 복용 체크리스트",
                    "자주 묻는 영양제·감기약 궁합 TOP 10", "건강·보험 정보 체크포인트", "개인정보처리방침"):
         check_true(f"KR 문구 {phrase}", phrase in json.dumps(KO, ensure_ascii=False))
-    for phrase in ("Pill Check", "Can I take these medicines together?", "Interaction verdict",
+    for phrase in ("Pill Check", "Drug Interaction Checker — Can I Take These Together?", "Interaction verdict",
                    "Today's dose checklist", "Top 10 supplement & cold-medicine combinations",
                    "Health & insurance checkpoints", "Privacy Policy"):
         check_true(f"EN 문구 {phrase}", phrase in json.dumps(EN, ensure_ascii=False))
